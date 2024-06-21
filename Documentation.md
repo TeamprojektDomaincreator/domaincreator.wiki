@@ -4,7 +4,7 @@
 
 The `DxfHandler` class is designed to handle DXF files, specifically focusing on decoding lines from the files and storing them on a per-layer basis. It provides convenient methods for navigating through the layers and extracting polylines.
 
-## `loadDxf(file: File)`
+## `loadDxf`
 
 **Description:**
 - Reads the provided DXF file using a FileReader.
@@ -20,7 +20,7 @@ await handler.loadDxf(file);
 ```
 
 
-## TODO: `extractObjects(layerIndices: number[]): number[][]`
+## TODO: `extractObjects`
 
 **Description:**
 
@@ -36,7 +36,7 @@ await handler.loadDxf(file);
 
 `line-tools.ts` contains all functions that are required for the preprocessing of the lines. The raw input are just lines, that may or may not intersect or connect to each other. To clear this up, there is as SweepLine algorithm that looks for all intersecting lines and splits them up into their smallest respective parts, resulting in a set op lines that maybe connect, but never overlap. Continuing from here is the `SpaceEfficientAdjacencyMatrix`. It allows for easily finding connections between lines. It has a method `convertToConnectedGraph()` that finds all lines that connect, and returns a collection of line segments, grouped together if they share a connection.
 
-## `sweepLine(lines: number[]): LineSegment[]`
+## `sweepLine`
 
 **Description:**
 The sweepLine function takes an array of numbers representing the coordinates of line segments, creates unique line segments from these coordinates, and processes them using the sweep line algorithm to split the segments at their intersections. It returns an array of the smallest line segments after all intersections have been processed.
