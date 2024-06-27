@@ -1,3 +1,10 @@
+# Processing pipeline
+
+- Parse DXF to lines in a list
+- Look for intersections and split each overlapping linesegment into its smallest components.
+- Group linesegments with other connecting segments
+- ... TODO
+
 # DxfHandler
 
 ## Overview
