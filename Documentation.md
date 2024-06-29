@@ -64,3 +64,13 @@ const result = sweepLine(lines);
 
 **Description:**
 The SpaceEfficientAdjacencyMatrix class efficiently represents an adjacency matrix for a graph using unique points and a compact representation for cells. It provides methods for setting and unsetting cells, retrieving cell values, and converting the matrix to a list of connected graphs. This implementation is designed to optimize memory usage compared to a traditional adjacency matrix.
+
+# Cycles
+
+**Description:**
+`cycles.ts`: This file contains the findCycles() function and helper functions. Their purpose is to identify all cycles within a single Connected Component. This allows verification whether the component can be displayed as a Polygon. Finding cycles is achieved using Depth-First Search (DFS). After all cycles in a component are detected, groups are formed based on cycles that share a common line.
+
+# Outlines
+
+**Description:**
+`outline.ts`: This file contains the findOutlineOfConnectedCyclesLines() function. It takes a group of cycles as input and determines the outline (outermost boundary) of that group. This is achieved using an Adjacency Matrix that represents connections between lines in the cycles. The algorithm starts at the leftmost point and searches for the connection with the largest clockwise angle from the current point. This process repeats until it returns to the starting point, defining the outermost boundary.
