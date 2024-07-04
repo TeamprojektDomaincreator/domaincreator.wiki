@@ -3,7 +3,9 @@
 - Parse DXF to lines in a list
 - Look for intersections and split each overlapping linesegment into its smallest components.
 - Group linesegments with other connecting segments
-- ... TODO
+- Detected Cycles in connected graphs
+- Find outline of each cycle
+- merge outlines with convex hull
 
 # DxfHandler
 
