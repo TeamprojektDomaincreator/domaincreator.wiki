@@ -46,6 +46,9 @@ To integrate Domaincreator into another project, refer to the implementation in 
 
 For further details on integrating Domaincreator, you can explore the source code and understand its functionality. Contributions and improvements are welcome; please refer to the issues and pull requests sections for current development discussions.
 
+## Little Demo
+TBD
+
 ---
 
 For more detailed information and updates, visit the [Domaincreator GitHub Repository](https://github.com/TeamprojektDomaincreator/domaincreator).
