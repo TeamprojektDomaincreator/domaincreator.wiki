@@ -6,6 +6,7 @@
 - Detected Cycles in connected graphs
 - Find outline of each cycle
 - merge outlines with convex hull
+- convert into eFlowFormat
 
 # DxfHandler
 
