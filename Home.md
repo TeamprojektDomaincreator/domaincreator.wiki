@@ -1,33 +1,51 @@
-# Description
+# Domaincreator Wiki
 
-## What can the Domaincreator do?
+## Description
 
-It parses all line entities from a DXF file and tries to find the outer domain of the drawing. All lines contained inside the domain will be reduced into their respective largest polygons and are classified as "objects" in eFlow terms. Resulting is a `.json` file in eFlow format that can be uploaded to the flowculate program. 
+### What can the Domaincreator do?
 
-## What can't it do?
+Domaincreator parses all line entities from a DXF file and identifies the outer domain of the drawing. It consolidates lines within this domain into their largest polygons, classifying these as "objects" in eFlow terms. The output is a `.json` file in eFlow format, which can be uploaded to the Flowculate program for further use.
 
-- The DXF parser does not support Blocks / Inserts. Reusable drawings (like doors or windows) wont be correctly parsed. This will be an issue for DXF files that have reusable walls. Given that this was never the case in any of the test files, the current implementation should be sufficient. 
+### What can't it do?
 
-- Files that don't adhere to the eFlow standard, cannot be converted (for example two unconnected floor plans).
+- **Blocks/Inserts**: The DXF parser does not support Blocks or Inserts. Reusable drawings, such as doors or windows, will not be parsed correctly. This can cause issues with DXF files that include reusable walls. However, the current implementation is sufficient for the provided test files.
+- **Non-eFlow Standard Files**: Files that do not adhere to the eFlow standard cannot be converted. This includes files with two unconnected floor plans or similar discrepancies.
 
-# Getting Started
-## Prerequestits
+## Getting Started
 
-A working installation of `npm` and a Browser is necessary.
+### Prerequisites
 
-## Set-Up
+- A working installation of `npm`.
+- A web browser.
 
-```bash
-# Clone the repository
-git clone https://github.com/TeamprojektDomaincreator/domaincreator.git
-# Move to project folder
-cd domaincreator
-# Pull and install dependencies
-npm install
-# Compile the projekt and run a server
-npm run serve
-```
+### Set-Up
 
-## TODO: Usage Instructions
+1. **Clone the repository**:
+    ```bash
+    git clone https://github.com/TeamprojektDomaincreator/domaincreator.git
+    ```
 
-To integrate the domaincreator into another project, refer to the implementation of `main.ts` on how to use it.
+2. **Navigate to the project folder**:
+    ```bash
+    cd domaincreator
+    ```
+
+3. **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+4. **Compile the project and run the server**:
+    ```bash
+    npm run serve
+    ```
+
+## Usage Instructions
+
+To integrate Domaincreator into another project, refer to the implementation in `main.ts`. This file demonstrates how to use Domaincreator for parsing DXF files and generating the required `.json` output.
+
+For further details on integrating Domaincreator, you can explore the source code and understand its functionality. Contributions and improvements are welcome; please refer to the issues and pull requests sections for current development discussions.
+
+---
+
+For more detailed information and updates, visit the [Domaincreator GitHub Repository](https://github.com/TeamprojektDomaincreator/domaincreator).
